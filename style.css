@@ -100,6 +100,12 @@ Optional additions:
 */
 .site-nav a{
 /* add properties here */
+color: var(--white);
+text-decoration: none;
+padding: 10px 18px;
+display: inline-block;
+border-radius: 8px;
+transition: background-color 0.3s;
 }
 /* TODO (CSS #2): Hover effect
 Target: .site-nav a:hover
@@ -110,6 +116,8 @@ You should define what changes when the mouse hovers:
 */
 .site-nav a:hover{
 /* add properties here */
+background-color: var(--accent);
+color:#ffffff;
 }
 /* TODO (CSS #3): Active link highlight
 Target: .site-nav a.active
@@ -123,6 +131,8 @@ Keep it visually consistent with your hover style.
 */
 .site-nav a.active{
 /* add properties here */
+background-color: rgba(255, 255, 255, 0.2);
+border-bottom: 2px solid var(--white);
 }
 /* Two-column layout (Flexbox)
 You may keep this as-is or modify later in the Design Studio.
@@ -148,6 +158,11 @@ Optional:
 */
 .sidebar{
 /* add properties here */
+background: var(--white);
+padding: 16px;
+border: 1px solid var(--border);
+border-radius: 12px;
+background-color: rgba(255, 255, 255, 0.8);
 }
 /* TODO (CSS #5): Card styling (Box Model)
 Target: .card
@@ -163,6 +178,12 @@ Optional:
 */
 .card{
 /* add properties here */
+background: var(--white);
+padding: 18px;
+margin-bottom: 16px;
+border: 1px solid var(--border);
+border-radius: 12px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.025);
 }
 /* TODO (CSS #6): Meta line
 Target: .meta
@@ -174,6 +195,9 @@ Typical properties:
 */
 .meta{
 /* add properties here */
+font-size: 0.9rem;
+color: #777;
+margin-bottom: 8px;
 }
 /* TODO (CSS #7): Tag “pill” styling
 Target: .tag
@@ -190,6 +214,13 @@ Optional:
 */
 .tag{
 /* add properties here */
+display: inline-block;
+padding: 5px 14px;
+margin: 4px 6px 4px 0;
+border: 1px solid var(--border);
+border-radius: 999px;
+background: #f5f5f5;
+color: var(--primary);
 }
 /* TODO (CSS #8): Video container
 Target: .video-wrap
@@ -202,10 +233,15 @@ Typical properties:
 */
 .video-wrap{
 /* add properties here */
+border: 1px solid var(--border);
+border-radius: 12px;
+overflow: hidden;
+background: #000;
 }
 .video-wrap iframe{
 width:100%;
-height:420px;
+aspect-ratio: 16 / 9;
+height:auto;
 border:0;
 display:block;
 }
@@ -233,6 +269,11 @@ Optional:
 */
 .notice{
 /* add properties here */
+border: 1px dashed #bbb;
+padding: 12px;
+border-radius: 12px;
+background: #fafafa;
+color: #545454;
 }
 /* Footer
 You can adjust padding and color, but keep it readable. */
